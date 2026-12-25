@@ -4,12 +4,12 @@ import headshot from "../../Assets/images/headshot.jpg";
 import { usePortfolioData } from "../../Data/DataProvider";
 import { profile } from "../../Data/profile";
 import { resumeUrl } from "../../Data/resume";
-import { splitSubtitle } from "../../Data/format";
+import { isCurrentRole, splitSubtitle } from "../../Data/format";
 import { ArrowRight, Download, GitHub, LinkedIn, Mail, MapPin } from "../ui/Icons";
 
 export default function Hero() {
   const { experiences } = usePortfolioData();
-  const current = experiences[0];
+  const current = experiences.find((experience) => isCurrentRole(experience.timeframe));
   const { company, details } = splitSubtitle(current?.subtitle);
   const team = details[0];
 
