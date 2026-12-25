@@ -4,7 +4,8 @@
 // that are out of date.
 //
 // Experiences, projects and skills come from the backend repo's data/*.json.
-// The hero's "current role" pill is derived from the first experience there.
+// The hero's "current role" pill shows the experience whose timeframe says
+// "Present", and is hidden when there isn't one.
 
 export type EducationEntry = {
   degree: string;
@@ -37,22 +38,23 @@ export const profile = {
 
   hero: {
     greeting: "Hi, I'm Gabe",
-    tagline: "Software Engineer @ Electronic Arts",
-    // TODO: rewrite. The 4th bullet is out of date (you're on AFL Tools now).
+    tagline: "Incoming Software Engineer @ Foundation Health",
     bullets: [
+      "Previously a Software Engineer at EA SPORTS, working on live-content tools and game modes for Madden NFL and College Football",
       "Graduate from the University of Florida 🐊 with a Computer Science Major and Business Administration and Economics Minors",
       "Prev SWE Intern @ Google and Electronic Arts",
       "ColorStack and SHPE Member, HSF Scholar",
-      "Currently a Software Engineer at the EA SPORTS Academy program, as a back-end engineer in the College Football Modes team.",
-      "Mostly been front-end / full stack developer, but with experience in tons of other tools, see some of what I've worked with below ~",
+      "Mostly full stack, from React and TypeScript to C++ game servers, see some of what I've worked with below ~",
     ],
     /** Organisations listed under the hero. */
     previously: ["Electronic Arts", "Google", "CodePath", "ColorStack"],
   },
 
-  // TODO: rewrite. Split into several strings to get separate paragraphs.
   about: [
-    "I'm currently a Software Engineer at Electronic Arts, where I'm part of the Software Engineering Academy. I began my time at EA on the College Football Modes team and now contribute to the AFL Live team. Previously, I interned with EA's Football SHIELD team after interviewing as an HSF Scholar, and later with Google on the Cloud Storage Encryption team. I graduated from the University of Florida with a bachelor's degree in Computer Science and minors in Business Administration and Economics. At UF, I served as a Tech Fellow for CodePath, was a founding E-Board member of UF's ColorStack chapter, later became Vice President and National Chapter Ambassador, and conducted undergraduate research applying AI to predict microstructure grain growth in materials science. I've remained actively involved with the Hispanic Scholarship Fund, attending the HSF STEM Summit as a Scholar in 2023, Mentor-in-Training in 2024, and Mentor in 2025. Currently, I also serve as an Advisory Council Member in Orlando.",
+    "I'm a software engineer joining Foundation Health in January 2027. Before that, I spent a year and a half at EA SPORTS, contributing to College Football 26, College Football 27, and Madden NFL 27. I started on the College Football Modes team while completing the EA SPORTS Academy, then moved to American Football Live Tools in early 2026, where I built tools that help content designers and QA create and test Ultimate Team content. I was also nominated for Rookie of the Year at our studio.",
+    "Earlier, I interned with EA's Football SHIELD team after interviewing as an HSF Scholar, and later with Google on the Cloud Storage Encryption team.",
+    "I graduated from the University of Florida with a bachelor's degree in Computer Science and minors in Business Administration and Economics. At UF, I served as a Tech Fellow for CodePath, was a founding E-Board member of UF's ColorStack chapter, later became Vice President and National Chapter Ambassador, and conducted undergraduate research applying AI to predict microstructure grain growth in materials science.",
+    "I've remained actively involved with the Hispanic Scholarship Fund, attending the HSF STEM Summit as a Scholar in 2023, Mentor-in-Training in 2024, and Mentor in 2025. Currently, I also serve as an Advisory Council Member in Orlando.",
   ],
 
   education: [
